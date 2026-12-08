@@ -1,5 +1,17 @@
 # penpair
 
+## 0.13.1
+
+### Patch Changes
+
+- 939fa7e: The project config validator reports every missing required field in one message, with a minimal valid file, instead of one field per run.
+- 939fa7e: `penpair marwes tokens snapshot` loads Marwes 1.5.0 and project theme files in plain Node: a `.css` import in the Marwes module graph no longer stops it (an on-demand loader hook answers it with an empty module).
+- 939fa7e: `penpair marwes tokens snapshot` resolves each project theme in its own mode, so the Dark overlay no longer carries Light values.
+- Updated dependencies [939fa7e]
+- Updated dependencies [939fa7e]
+- Updated dependencies [939fa7e]
+  - @penpair/web@0.13.1
+
 ## 0.13.0
 
 ### Patch Changes
